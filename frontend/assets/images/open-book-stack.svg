@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 470" width="640" height="470">
+  <defs>
+    <linearGradient id="woodBase" x1="0" y1="0" x2="1" y2="0.4">
+      <stop offset="0%" stop-color="#8b4f24"/>
+      <stop offset="55%" stop-color="#b66b34"/>
+      <stop offset="100%" stop-color="#7c421a"/>
+    </linearGradient>
+    <linearGradient id="darkCover1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1d242d"/>
+      <stop offset="100%" stop-color="#0d1218"/>
+    </linearGradient>
+    <linearGradient id="darkCover2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#222a35"/>
+      <stop offset="100%" stop-color="#11161d"/>
+    </linearGradient>
+    <linearGradient id="thickPages" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#efe3c9"/>
+      <stop offset="50%" stop-color="#e3d2b0"/>
+      <stop offset="100%" stop-color="#cbb791"/>
+    </linearGradient>
+    <linearGradient id="leftLeaf" x1="0" y1="0" x2="1" y2="0.3">
+      <stop offset="0%" stop-color="#f7ebd2"/>
+      <stop offset="65%" stop-color="#fcf4e2"/>
+      <stop offset="100%" stop-color="#d7c5a1"/>
+    </linearGradient>
+    <linearGradient id="rightLeaf" x1="0" y1="0" x2="1" y2="0.3">
+      <stop offset="0%" stop-color="#d3bf99"/>
+      <stop offset="30%" stop-color="#fdf7ea"/>
+      <stop offset="100%" stop-color="#efe0c2"/>
+    </linearGradient>
+    <filter id="bookShadow" x="-12%" y="-12%" width="128%" height="130%">
+      <feDropShadow dx="0" dy="10" stdDeviation="9" flood-color="#060d18" flood-opacity="0.58"/>
+    </filter>
+  </defs>
+
+  <!-- Warm Wooden Tabletop Foreground -->
+  <polygon points="0,375 640,340 640,470 0,470" fill="url(#woodBase)"/>
+  <ellipse cx="265" cy="410" rx="280" ry="38" fill="#070e18" opacity="0.52"/>
+
+  <!-- Bottom Thick Hardcover Book -->
+  <g filter="url(#bookShadow)">
+    <polygon points="0,336 228,392 496,356 265,305" fill="#181e26"/>
+    <path d="M0,336 L228,392 L228,450 L0,395 Z" fill="url(#darkCover1)"/>
+    <!-- Gold spine accent -->
+    <line x1="168" y1="378" x2="168" y2="436" stroke="#c89535" stroke-width="2.5" opacity="0.8"/>
+    <line x1="180" y1="381" x2="180" y2="439" stroke="#c89535" stroke-width="1.5" opacity="0.6"/>
+    <!-- Thick Page Block -->
+    <polygon points="228,392 490,356 490,410 228,448" fill="url(#thickPages)"/>
+    <line x1="234" y1="405" x2="486" y2="369" stroke="#baa47e" stroke-width="1.1"/>
+    <line x1="234" y1="418" x2="486" y2="382" stroke="#baa47e" stroke-width="1.1"/>
+    <line x1="234" y1="431" x2="486" y2="395" stroke="#baa47e" stroke-width="1.1"/>
+    <!-- Bottom Board Rim -->
+    <polygon points="222,446 498,408 498,415 222,455" fill="#11161d"/>
+  </g>
+
+  <!-- Middle Thick Hardcover Book -->
+  <g filter="url(#bookShadow)">
+    <polygon points="0,262 248,308 538,284 285,244" fill="#1e2631"/>
+    <path d="M0,262 L248,308 L248,370 L0,322 Z" fill="url(#darkCover2)"/>
+    <!-- Subtle spine decoration -->
+    <line x1="88" y1="280" x2="88" y2="338" stroke="#d09c3b" stroke-width="2" opacity="0.75"/>
+    <line x1="98" y1="282" x2="98" y2="340" stroke="#d09c3b" stroke-width="1.2" opacity="0.55"/>
+    <line x1="204" y1="300" x2="204" y2="360" stroke="#d09c3b" stroke-width="2" opacity="0.75"/>
+    <!-- Thick Page Block -->
+    <polygon points="248,308 532,284 532,340 248,368" fill="url(#thickPages)"/>
+    <line x1="254" y1="322" x2="528" y2="298" stroke="#baa47e" stroke-width="1.1"/>
+    <line x1="254" y1="336" x2="528" y2="311" stroke="#baa47e" stroke-width="1.1"/>
+    <line x1="254" y1="350" x2="528" y2="325" stroke="#baa47e" stroke-width="1.1"/>
+    <polygon points="242,366 540,338 540,346 242,374" fill="#121720"/>
+  </g>
+
+  <!-- Large Open Cream Book on Top -->
+  <g filter="url(#bookShadow)">
+    <!-- Open Book Cover Base -->
+    <path d="M0,224 L182,270 L206,274 L486,262 L456,246 L194,254 L0,210 Z" fill="#151b24"/>
+    <!-- Under-fan shadow & lower pages -->
+    <path d="M0,214 C72,216 142,232 194,264 L482,254 C412,232 308,228 194,256 Z" fill="#cab48f"/>
+    <path d="M0,200 C74,200 144,218 194,256 C288,218 394,216 482,244 L468,230 C382,202 284,204 194,244 C144,208 74,188 0,190 Z" fill="#e5d4b3"/>
+
+    <!-- Left Fanned Pages -->
+    <path d="M0,180 C68,184 138,206 192,248 L142,102 C82,118 34,138 0,158 Z" fill="url(#leftLeaf)" stroke="#d2be98" stroke-width="1.2"/>
+    <path d="M192,248 C154,196 130,148 118,96 C66,118 22,138 0,152" fill="none" stroke="#d2be98" stroke-width="1.2"/>
+
+    <!-- Dramatic Elevated Left Page -->
+    <path d="M192,248 C158,182 146,120 156,74 C108,88 64,114 34,148 C82,158 142,196 192,248 Z" fill="#fcf5e3" stroke="#cbb68f" stroke-width="1.2"/>
+    <!-- Second Lifted Center Page -->
+    <path d="M192,248 C178,180 184,114 214,68 C264,78 310,104 344,142 C292,158 238,196 192,248 Z" fill="#fefaf0" stroke="#cbb68f" stroke-width="1.2"/>
+
+    <!-- Right Fanned Pages -->
+    <path d="M192,248 C276,204 374,196 472,226 L418,128 C332,126 254,158 192,248 Z" fill="url(#rightLeaf)" stroke="#d2be98" stroke-width="1.2"/>
+    <path d="M192,248 C278,194 372,178 462,206" fill="none" stroke="#d4c09a" stroke-width="1.1"/>
+    <path d="M192,248 C280,184 366,162 450,184" fill="none" stroke="#d4c09a" stroke-width="1.1"/>
+
+    <!-- Printed Book Text Columns (subtle crisp lines) -->
+    <g stroke="#b8a484" stroke-width="1.3" opacity="0.65">
+      <line x1="158" y1="102" x2="124" y2="112"/>
+      <line x1="154" y1="114" x2="112" y2="126"/>
+      <line x1="152" y1="126" x2="104" y2="140"/>
+      <line x1="154" y1="138" x2="106" y2="152"/>
+      <line x1="158" y1="150" x2="114" y2="164"/>
+      <line x1="164" y1="162" x2="124" y2="176"/>
+
+      <line x1="222" y1="92" x2="278" y2="106"/>
+      <line x1="216" y1="104" x2="292" y2="122"/>
+      <line x1="212" y1="116" x2="300" y2="138"/>
+      <line x1="210" y1="128" x2="296" y2="150"/>
+      <line x1="208" y1="140" x2="288" y2="162"/>
+      <line x1="206" y1="152" x2="276" y2="174"/>
+
+      <line x1="308" y1="164" x2="388" y2="152"/>
+      <line x1="296" y1="176" x2="398" y2="162"/>
+      <line x1="284" y1="188" x2="406" y2="174"/>
+      <line x1="272" y1="200" x2="414" y2="186"/>
+    </g>
+
+    <!-- Spine Crease Shading -->
+    <path d="M188,246 L198,248 L196,266 L186,264 Z" fill="#8b7355" opacity="0.55"/>
+  </g>
+</svg>

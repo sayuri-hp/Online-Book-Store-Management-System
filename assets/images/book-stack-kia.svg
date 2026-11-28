@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <defs>
+    <linearGradient id="woodTable" x1="0" y1="0" x2="1" y2="0.4">
+      <stop offset="0%" stop-color="#a55b2a"/>
+      <stop offset="50%" stop-color="#c97a3e"/>
+      <stop offset="100%" stop-color="#87451c"/>
+    </linearGradient>
+    <linearGradient id="navySpine" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1b395f"/>
+      <stop offset="45%" stop-color="#0d2340"/>
+      <stop offset="100%" stop-color="#061426"/>
+    </linearGradient>
+    <linearGradient id="goldFoil" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fce37d"/>
+      <stop offset="50%" stop-color="#eab326"/>
+      <stop offset="100%" stop-color="#c88d10"/>
+    </linearGradient>
+    <linearGradient id="pageCream" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#e9dec7"/>
+      <stop offset="40%" stop-color="#faf5e8"/>
+      <stop offset="100%" stop-color="#d8cab0"/>
+    </linearGradient>
+    <filter id="dropShadow" x="-10%" y="-10%" width="125%" height="130%">
+      <feDropShadow dx="0" dy="8" stdDeviation="7" flood-color="#040b16" flood-opacity="0.55"/>
+    </filter>
+  </defs>
+
+  <!-- Warm glossy oak tabletop -->
+  <ellipse cx="290" cy="310" rx="340" ry="62" fill="url(#woodTable)"/>
+  <ellipse cx="270" cy="300" rx="280" ry="38" fill="#df9456" opacity="0.22"/>
+  <ellipse cx="240" cy="296" rx="225" ry="22" fill="#061121" opacity="0.52"/>
+
+  <!-- Bottom Book: Achievement -->
+  <g filter="url(#dropShadow)">
+    <!-- Cover & Spine -->
+    <path d="M22,226 C15,244 15,274 24,292 L356,304 C370,305 385,301 398,294 L506,248 L480,204 L22,226 Z" fill="url(#navySpine)"/>
+    <!-- Top board edge -->
+    <polygon points="22,226 356,236 506,200 185,192" fill="#132e52" stroke="#d8a224" stroke-width="1.5"/>
+    <!-- Page block on right -->
+    <polygon points="362,240 492,206 492,246 362,296" fill="url(#pageCream)"/>
+    <line x1="368" y1="252" x2="486" y2="217" stroke="#b9a98b" stroke-width="1"/>
+    <line x1="368" y1="264" x2="486" y2="227" stroke="#b9a98b" stroke-width="1"/>
+    <line x1="368" y1="276" x2="486" y2="237" stroke="#b9a98b" stroke-width="1"/>
+    <!-- Gold spine ribs & bands -->
+    <path d="M46,227 C40,247 40,275 48,293" stroke="url(#goldFoil)" stroke-width="2.5" fill="none"/>
+    <path d="M56,227 C50,247 50,275 58,293" stroke="url(#goldFoil)" stroke-width="1.5" fill="none"/>
+    <path d="M322,235 C316,257 316,285 324,303" stroke="url(#goldFoil)" stroke-width="2.5" fill="none"/>
+    <path d="M332,235 C326,257 326,285 334,303" stroke="url(#goldFoil)" stroke-width="1.5" fill="none"/>
+    <!-- Gold spine text -->
+    <text x="190" y="274" text-anchor="middle" fill="url(#goldFoil)" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="31" letter-spacing="1.2" transform="rotate(1.6, 190, 274)">Achievement</text>
+  </g>
+
+  <!-- Middle Book: Inspiration -->
+  <g filter="url(#dropShadow)">
+    <path d="M34,158 C27,178 27,208 36,226 L346,238 C362,239 376,234 390,227 L484,188 L462,144 L34,158 Z" fill="url(#navySpine)"/>
+    <polygon points="34,158 346,168 484,138 184,132" fill="#17355d" stroke="#d8a224" stroke-width="1.5"/>
+    <polygon points="352,172 474,144 474,185 352,229" fill="url(#pageCream)"/>
+    <line x1="358" y1="184" x2="468" y2="154" stroke="#b9a98b" stroke-width="1"/>
+    <line x1="358" y1="196" x2="468" y2="165" stroke="#b9a98b" stroke-width="1"/>
+    <line x1="358" y1="208" x2="468" y2="176" stroke="#b9a98b" stroke-width="1"/>
+    <path d="M58,159 C52,180 52,208 60,227" stroke="url(#goldFoil)" stroke-width="2.5" fill="none"/>
+    <path d="M68,159 C62,180 62,208 70,227" stroke="url(#goldFoil)" stroke-width="1.5" fill="none"/>
+    <path d="M312,167 C306,189 306,217 314,237" stroke="url(#goldFoil)" stroke-width="2.5" fill="none"/>
+    <path d="M322,167 C316,189 316,217 324,237" stroke="url(#goldFoil)" stroke-width="1.5" fill="none"/>
+    <text x="190" y="206" text-anchor="middle" fill="url(#goldFoil)" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="31" letter-spacing="1.2" transform="rotate(1.4, 190, 206)">Inspiration</text>
+  </g>
+
+  <!-- Top Book: Knowledge -->
+  <g filter="url(#dropShadow)">
+    <path d="M28,94 C21,114 21,142 30,160 L338,168 C354,169 368,165 382,158 L468,124 L448,84 L28,94 Z" fill="url(#navySpine)"/>
+    <polygon points="28,94 338,104 468,80 170,74" fill="#1b3c68" stroke="#d8a224" stroke-width="1.5"/>
+    <polygon points="344,108 458,84 458,122 344,160" fill="url(#pageCream)"/>
+    <line x1="350" y1="118" x2="452" y2="93" stroke="#b9a98b" stroke-width="1"/>
+    <line x1="350" y1="130" x2="452" y2="104" stroke="#b9a98b" stroke-width="1"/>
+    <line x1="350" y1="142" x2="452" y2="114" stroke="#b9a98b" stroke-width="1"/>
+    <path d="M52,95 C46,115 46,143 54,161" stroke="url(#goldFoil)" stroke-width="2.5" fill="none"/>
+    <path d="M62,95 C56,115 56,143 64,161" stroke="url(#goldFoil)" stroke-width="1.5" fill="none"/>
+    <path d="M304,103 C298,124 298,150 306,167" stroke="url(#goldFoil)" stroke-width="2.5" fill="none"/>
+    <path d="M314,103 C308,124 308,150 316,167" stroke="url(#goldFoil)" stroke-width="1.5" fill="none"/>
+    <text x="184" y="140" text-anchor="middle" fill="url(#goldFoil)" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="30" letter-spacing="1.2" transform="rotate(1.2, 184, 140)">Knowledge</text>
+  </g>
+
+  <!-- Open Cream Book resting on top -->
+  <g filter="url(#dropShadow)">
+    <!-- Dark cover base -->
+    <path d="M66,78 L216,92 L248,96 L396,66 L364,46 L236,68 L108,52 Z" fill="#182231"/>
+    <!-- Left open pages -->
+    <path d="M74,72 C125,62 184,68 232,88 L234,64 C186,44 126,38 80,48 Z" fill="#f9f3e4" stroke="#d5c6aa" stroke-width="1"/>
+    <path d="M84,64 C132,55 184,61 232,80" fill="none" stroke="#d8cbb2" stroke-width="1"/>
+    <path d="M96,56 C142,48 188,54 232,72" fill="none" stroke="#d8cbb2" stroke-width="1"/>
+    <!-- Right open pages -->
+    <path d="M232,88 C276,65 334,54 388,60 L376,38 C324,32 272,42 234,64 Z" fill="#fdfaf0" stroke="#d5c6aa" stroke-width="1"/>
+    <path d="M232,80 C276,58 332,48 382,53" fill="none" stroke="#d8cbb2" stroke-width="1"/>
+    <path d="M232,72 C274,51 328,42 376,46" fill="none" stroke="#d8cbb2" stroke-width="1"/>
+    <!-- Subtle book text lines on top right page -->
+    <line x1="256" y1="54" x2="348" y2="44" stroke="#c8b99c" stroke-width="1.2"/>
+    <line x1="262" y1="61" x2="356" y2="50" stroke="#c8b99c" stroke-width="1.2"/>
+    <line x1="112" y1="53" x2="206" y2="63" stroke="#c8b99c" stroke-width="1.2"/>
+    <line x1="106" y1="60" x2="198" y2="70" stroke="#c8b99c" stroke-width="1.2"/>
+  </g>
+</svg>

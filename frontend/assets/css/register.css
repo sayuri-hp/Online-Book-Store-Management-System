@@ -1,0 +1,383 @@
+:root {
+    --reg-navy-950: #061830;
+    --reg-navy-900: #0a203e;
+    --reg-navy-800: #12315c;
+    --reg-gold-500: #f5c518;
+    --reg-cream: #faf6ed;
+    --reg-white: #ffffff;
+    --reg-border: #e4e7ec;
+    --reg-text-muted: #64748b;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+}
+
+body.register-page {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background-color: var(--reg-cream);
+    color: var(--reg-navy-900);
+    min-height: 100vh;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* ===========================
+   HEADER NAVIGATION BAR
+   =========================== */
+.reg-header {
+    background: linear-gradient(180deg, #0b2241 0%, #081b35 100%);
+    color: var(--reg-white);
+    height: 68px;
+    width: 100%;
+    position: relative;
+    z-index: 30;
+    box-shadow: 0 2px 10px rgba(6, 24, 48, 0.25);
+}
+
+.reg-nav-container {
+    max-width: 1320px;
+    height: 100%;
+    margin: 0 auto;
+    padding: 0 32px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+}
+
+.reg-brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+    color: var(--reg-white);
+    flex-shrink: 0;
+}
+
+.reg-brand-icon {
+    width: 48px;
+    height: 42px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.reg-brand-icon svg {
+    width: 100%;
+    height: 100%;
+}
+
+.reg-brand-text {
+    display: flex;
+    flex-direction: column;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.18;
+    letter-spacing: -0.01em;
+}
+
+.reg-nav-links {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.reg-nav-link {
+    color: rgba(255, 255, 255, 0.94);
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 500;
+    transition: color 0.16s ease;
+    white-space: nowrap;
+}
+
+.reg-nav-link:hover {
+    color: var(--reg-gold-500);
+}
+
+.reg-mobile-btn {
+    display: none;
+    background: transparent;
+    border: none;
+    color: var(--reg-white);
+    cursor: pointer;
+    padding: 6px;
+}
+
+.reg-mobile-btn svg {
+    width: 26px;
+    height: 26px;
+}
+
+/* ===========================
+   SPLIT LAYOUT (46% / 54%)
+   =========================== */
+.reg-split {
+    display: flex;
+    width: 100%;
+    min-height: calc(100vh - 68px);
+}
+
+/* Left Side: 46% Sharp Library Image + Open Book Stack */
+.reg-left-media {
+    flex: 0 0 46%;
+    width: 46%;
+    position: relative;
+    overflow: hidden;
+    background-color: #1a120b;
+}
+
+.reg-library-photo {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 60% 44%;
+}
+
+.reg-library-tint {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        180deg,
+        rgba(12, 18, 28, 0.12) 0%,
+        rgba(12, 18, 28, 0.04) 55%,
+        rgba(14, 10, 6, 0.35) 100%
+    );
+}
+
+.reg-open-book-foreground {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 96%;
+    max-width: 600px;
+    max-height: 70%;
+    object-fit: contain;
+    object-position: left bottom;
+    pointer-events: none;
+    z-index: 2;
+}
+
+/* Right Side: 54% Cream Registration Section */
+.reg-right-panel {
+    flex: 0 0 54%;
+    width: 54%;
+    background-color: var(--reg-cream);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: clamp(16px, 3vh, 36px) 32px;
+}
+
+.reg-form-box {
+    width: 100%;
+    max-width: 420px;
+}
+
+.reg-title {
+    margin: 0;
+    text-align: center;
+    font-size: clamp(1.75rem, 3.2vh, 2.15rem);
+    font-weight: 800;
+    color: var(--reg-navy-900);
+    letter-spacing: -0.02em;
+    line-height: 1.15;
+}
+
+.reg-subtitle {
+    margin: 6px 0 clamp(16px, 2.6vh, 24px);
+    text-align: center;
+    font-size: 0.98rem;
+    font-weight: 500;
+    color: #1f2e44;
+}
+
+/* Alerts */
+.reg-alert {
+    padding: 10px 14px;
+    border-radius: 9px;
+    font-size: 0.86rem;
+    font-weight: 500;
+    margin-bottom: 12px;
+    line-height: 1.4;
+}
+
+.reg-alert-error {
+    background: #fef2f2;
+    color: #991b1b;
+    border: 1px solid #fecaca;
+}
+
+.reg-alert-success {
+    background: #ecfdf5;
+    color: #065f46;
+    border: 1px solid #a7f3d0;
+}
+
+/* 5 Vertically Arranged Input Fields */
+.reg-form {
+    display: flex;
+    flex-direction: column;
+    gap: clamp(10px, 1.5vh, 14px);
+}
+
+.reg-input-wrap {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.reg-input-icon {
+    position: absolute;
+    left: 15px;
+    width: 18px;
+    height: 18px;
+    color: var(--reg-navy-900);
+    pointer-events: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.reg-input {
+    width: 100%;
+    height: clamp(42px, 5.8vh, 47px);
+    padding: 0 44px 0 44px;
+    background: var(--reg-white);
+    border: 1px solid var(--reg-border);
+    border-radius: 9px;
+    font-family: inherit;
+    font-size: 0.94rem;
+    color: var(--reg-navy-900);
+    box-shadow: 0 2px 8px rgba(10, 32, 62, 0.05);
+    outline: none;
+    transition: border-color 0.16s ease, box-shadow 0.16s ease;
+}
+
+.reg-input::placeholder {
+    color: #5b6575;
+    font-weight: 500;
+}
+
+.reg-input:focus {
+    border-color: var(--reg-navy-900);
+    box-shadow: 0 0 0 3px rgba(245, 197, 24, 0.34);
+}
+
+.reg-eye-btn {
+    position: absolute;
+    right: 13px;
+    background: transparent;
+    border: none;
+    color: var(--reg-navy-900);
+    cursor: pointer;
+    padding: 4px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.reg-eye-btn:hover {
+    color: var(--reg-navy-800);
+}
+
+.reg-eye-btn svg {
+    width: 19px;
+    height: 19px;
+}
+
+/* Register Account Button */
+.reg-submit-btn {
+    margin-top: 4px;
+    width: 100%;
+    height: clamp(44px, 6vh, 48px);
+    background: var(--reg-navy-900);
+    color: var(--reg-white);
+    border: none;
+    border-radius: 9px;
+    font-family: inherit;
+    font-size: 0.98rem;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 6px 16px rgba(10, 32, 62, 0.22);
+    transition: background-color 0.16s ease, transform 0.16s ease;
+}
+
+.reg-submit-btn:hover {
+    background: var(--reg-navy-800);
+    transform: translateY(-1px);
+}
+
+/* Login Link Below Button */
+.reg-login-prompt {
+    margin: clamp(12px, 2vh, 18px) 0 0;
+    text-align: center;
+    font-size: 0.92rem;
+    color: #1f2e44;
+}
+
+.reg-login-prompt a {
+    color: var(--reg-navy-900);
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.reg-login-prompt a:hover {
+    text-decoration: underline;
+}
+
+/* ===========================
+   RESPONSIVE DESIGN
+   =========================== */
+@media (max-width: 960px) {
+    .reg-split {
+        flex-direction: column;
+        min-height: auto;
+    }
+    .reg-left-media {
+        flex: none;
+        width: 100%;
+        height: 290px;
+    }
+    .reg-open-book-foreground {
+        max-width: 420px;
+        max-height: 92%;
+    }
+    .reg-right-panel {
+        flex: none;
+        width: 100%;
+        padding: 32px 24px 44px;
+    }
+}
+
+@media (max-width: 780px) {
+    .reg-mobile-btn {
+        display: inline-flex;
+    }
+    .reg-nav-links {
+        display: none;
+        position: absolute;
+        top: 68px;
+        left: 0;
+        right: 0;
+        background: var(--reg-navy-900);
+        flex-direction: column;
+        padding: 16px 24px 20px;
+        gap: 12px;
+        border-top: 1px solid rgba(255, 255, 255, 0.12);
+    }
+    .reg-nav-links.open {
+        display: flex;
+    }
+}

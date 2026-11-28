@@ -1,0 +1,10 @@
+.git
+.github
+.env
+.env.local
+.DS_Store
+Thumbs.db
+data/sessions
+data/*.log
+*.log
+backend/data/sessions

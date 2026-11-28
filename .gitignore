@@ -1,0 +1,30 @@
+# Environment & Secret Credentials
+.env
+.env.local
+
+# Vendor & Temporary files
+vendor/
+node_modules/
+*.log
+.DS_Store
+Thumbs.db
+
+# Database local storage
+*.sqlite
+*.sqlite3
+data/*.sqlite
+
+# Vercel Cache
+.vercel/
+# PHP session files
+data/sessions/
+backend/data/sessions/
+
+# User uploaded avatars
+uploads/
+frontend/uploads/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
